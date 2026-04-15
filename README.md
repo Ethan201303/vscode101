@@ -1,0 +1,70 @@
+# Getting started with Visual Studio Code
+
+In this tutorial, we walk you through using Visual Studio Code powered with AI features.
+
+<iframe src="https://www.youtube-nocookie.com/embed/f8_uF_IDV50" width="640" height="320" allowFullScreen="true" frameBorder="0" title="Getting Started with Visual Studio Code"></iframe>
+
+Here's the next video we recommend: [Code Editing in Visual Studio Code](/docs/introvideos/codeediting.md)
+
+Explore more in the [VS Code Tutorial](/docs/getstarted/getting-started.md) and [GitHub Copilot's Quickstart](/docs/getstarted/copilot-quickstart.md).
+
+## Helpful shortcuts
+
+* Download and install VS Code.
+  * From [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+* Open a folder
+  * **File** > **Open Folder** (`kb(workbench.action.files.openFolder)`)
+* Open the Chat view
+  * **View** > **Chat** (`kb(workbench.action.chat.open)`)
+* File Explorer
+  * **View** > **Explorer** (`kb(workbench.view.explorer)`)
+* Search view
+  * **View** > **Search** (`kb(workbench.view.search)`)
+* Source Control
+  * **View** > **Source Control (SCM)** (`kb(workbench.view.scm)`)
+* Run and Debug
+  * **View** > **Run** (`kb(workbench.view.debug)`)
+* Extensions view
+  * **View** > **Extensions** (`kb(workbench.view.extensions)`)
+* Open the Command Palette.
+  * **View** > **Command Palette...** (`kb(workbench.action.showCommands)`)
+* Output panel
+  * **View** > **Output** (`kb(workbench.action.output.toggleOutput)`)
+* Debug Console
+  * **View** > **Debug Console** (`kb(workbench.debug.action.toggleRepl)`)
+* Problems panel
+  * **View** > **Problems** (`kb(workbench.actions.view.problems)`)
+* Integrated Terminal
+  * **View** > **Terminal** (`kb(workbench.action.terminal.toggleTerminal)`)
+* Create a new file
+  * **File** > **New File** (`kb(workbench.action.files.newUntitledFile)`)
+* Save a file
+  * **File** > **Save** (`kb(workbench.action.files.save)`)
+* Auto Save
+  * **File** > **Auto Save**
+* Run
+  * **Run** > **Start Debugging** (`kb(workbench.action.debug.start)`)
+* Zoom
+  * Zoom out (`kb(workbench.action.zoomOut)`)
+  * Zoom in (`kb(workbench.action.zoomIn)`)
+
+## Next video
+
+* [Code Editing in Visual Studio Code](/docs/introvideos/codeediting.md) - Learn about the advanced code editing features in VS Code.
+* [Introductory Videos](/docs/getstarted/introvideos.md) - Review the entire list of videos.
+
+## Related resources
+
+* [User Interface](/docs/getstarted/userinterface.md) - View the documentation for VS Code.
+* [Setup Overview](/docs/setup/setup-overview.md) - Documentation for getting up and running with VS Code, including platform specific setup.
+* [IntelliSense](/docs/editing/intellisense.md) -VS Code brings smart code completions as you type.
+
+## Recipe List Demo
+
+已添加一个简单的食谱演示应用到工作区根目录，文件如下：
+
+- [index.html](index.html) - 应用入口
+- [style.css](style.css) - 样式
+- [app.js](app.js) - 逻辑（包含示例食谱，使用 localStorage 持久化）
+
+打开 [index.html](index.html) 来查看并交互该演示应用：添加食谱、查看和删除。

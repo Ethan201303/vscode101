@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Recipe List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <h1>食谱列表</h1>
+            <p class="subtitle">添加、查看并删除你的食谱</p>
+        </header>
+
+        <section class="form-section">
+            <form id="recipe-form" class="recipe-form">
+                <div class="field">
+                    <label for="name">名称</label>
+                    <input id="name" name="name" type="text" placeholder="例如：番茄意面" required>
+                </div>
+                <div class="field">
+                    <label for="description">描述</label>
+                    <textarea id="description" name="description" rows="2" placeholder="简单描述做法或配料"></textarea>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn btn-primary">添加食谱</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>我的食谱</h2>
+            <ul id="recipe-list" class="recipe-list" aria-live="polite"></ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
